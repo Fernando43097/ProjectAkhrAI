@@ -1,0 +1,42 @@
+{
+  "classifier_on_counts": {
+    "accuracy": 0.9968,
+    "macro_f1": 0.9968
+  },
+  "end_to_end_forecast": {
+    "accuracy": 0.7198,
+    "macro_f1": 0.5826,
+    "within_one_level": 0.998
+  },
+  "baseline_majority_by_day_hour": {
+    "accuracy": 0.7297,
+    "macro_f1": 0.5877
+  },
+  "per_class_f1_end_to_end": {
+    "low": 0.2386,
+    "normal": 0.7911,
+    "padat": 0.7181
+  },
+  "trained_at": "2026-12-15T06:08:10",
+  "sklearn_version": "1.4.0",
+  "n_rows": 5952,
+  "n_days": 62,
+  "cv": "GroupKFold(5) per hari utuh",
+  "class_distribution": {
+    "normal": 3610,
+    "padat": 1508,
+    "low": 834
+  },
+  "feature_importance": {
+    "TruckCount": 0.3113,
+    "Total": 0.2894,
+    "BusCount": 0.1634,
+    "CarCount": 0.1634,
+    "BikeCount": 0.0405,
+    "Hour": 0.0191,
+    "IsRushHour": 0.0076,
+    "DayNum": 0.0029,
+    "Minute": 0.0015,
+    "IsWeekend": 0.0008
+  }
+}
